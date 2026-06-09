@@ -50,3 +50,12 @@ java PlataformaVideojuegos
 
 Fabrizio Antonio D'Amato Osorio
 "@ | Set-Content -Path README.md -Encoding utf8
+## Estructuras utilizadas
+
+El arbol se utiliza para representar categorias jerarquicas de videojuegos.
+El grafo se utiliza para representar relaciones entre jugadores mediante listas de adyacencia.
+
+## Recorridos implementados
+
+En el arbol se implementaron los recorridos preorden y por niveles.
+En el grafo se implementaron los recorridos BFS y DFS.
